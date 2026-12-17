@@ -10,11 +10,12 @@ author_profile: true
 
 Upcoming Activities
 ======
-* 16 Oct 2026: [BGTS Doctoral Day 2026](https://www.uni-bielefeld.de/einrichtungen/bgts/events/bgts-doctoral-day/bgts-doctoral-day-2026/){:target="_blank"}, Universität Bielefeld
-* 7-9 Dec 2026: [Women in Algebra and Symbolic Computation IV](https://www.computeralgebra.de/women-in-algebra-and-symbolic-computation-iv/){:target="_blank"}, Bad Dürkheim
+* 27-29 Jan 2027: [Graduate Student Meeting in Applied Algebra and Combinatorics](https://www.mis.mpg.de/events/series/the-8th-graduate-student-meeting-in-applied-algebra-and-combinatorics-gsmaac){:target="_blank"}, MPI MIS Leipzig
 
 Contributed Talks
 ======
+* 7-9 Dec 2026: [Women in Algebra and Symbolic Computation IV](https://www.computeralgebra.de/women-in-algebra-and-symbolic-computation-iv/){:target="_blank"}, Bad Dürkheim
+* 16 Oct 2026: [BGTS Doctoral Day 2026](https://www.uni-bielefeld.de/einrichtungen/bgts/events/bgts-doctoral-day/bgts-doctoral-day-2026/){:target="_blank"}, Universität Bielefeld
 * 10-11 Sept 2026: [Westfälische Stochastic Tage 2026](https://math.uni-paderborn.de/ag/arbeitsgruppe-wahrscheinlichkeitstheorie/forschung/konferenzen/westfaelische-stochastiktage-2026){:target="_blank"}, Universität Paderborn
 * 1 Sept 2026: [Algebraic Statistics - European Women in Mathematics General Meeting 2026](https://sites.google.com/view/ewm2026alg-stat/startseite){:target="_blank"}, University of Warwick
 * 7 May 2026: [Young Researchers Conference on Combinatorial Synergies](https://mathconf.eu/yrccs-2026/talks.html){:target="_blank"}, FU Berlin
